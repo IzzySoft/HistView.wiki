@@ -9,3 +9,4 @@
 
 * [[HistView]]: Detailed description
 * [[Documentation]]: Installation, Configuration, and basic usage
+* How to [[Limit Downloads]] by IP+Prog
